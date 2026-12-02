@@ -1,8 +1,10 @@
 # 🤖 Local AI Sidebar Chrome Extension
 
-A **privacy-first** Chrome extension that adds an AI-powered sidebar using **only your browser's local AI**. No internet, no accounts, no data sharing - everything processes locally on your device using Chrome's built-in AI model.
+A **privacy-first** Chrome extension that adds an AI-powered sidebar using **only your browser's local AI**. No accounts, no data sharing - everything processes locally on your device using Chrome's built-in AI model.
 
-> **🔒 PRIVACY GUARANTEE**: Your content never leaves your device. The AI never automatically accesses pages - you explicitly choose what to share. All data stored locally in Chrome storage, never synced. Zero data transmission, zero external API calls, zero privacy concerns.
+Entered in the [Google Chrome Built-in AI Challenge 2025](https://devpost.com/software/local-ai-sidebar-chrome-extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/local-ai-sidebar/oihcenhffgplemccnbaopcflipaiplmo) · [Demo video](https://youtu.be/ILo-3HzNDAo)
+
+> **🔒 PRIVACY GUARANTEE**: Your content never leaves your device. The AI never automatically accesses pages - you explicitly choose what to share. All data stored locally in Chrome storage, never synced. The only downloads are the models themselves, once: Gemini Nano through Chrome, and a small text-embedding model for the knowledge library. Your prompts, documents and answers are never sent anywhere.
 
 ## ✨ Key Features
 
@@ -98,7 +100,7 @@ Go to **Prompts** tab to save frequently-used prompts for one-click access.
 
 **Processing:**
 - **100% Local AI**: All processing happens on your device using Chrome's built-in Gemini Nano model
-- **Zero Network Calls**: No data sent to external servers - ever
+- **No data sent anywhere**: your prompts, documents and answers never leave the device. The only network use is downloading the models once (Gemini Nano through Chrome, and the Universal Sentence Encoder used for the knowledge library's embeddings)
 - **Works Offline**: Complete functionality without internet after initial model download
 - **Open Source**: Full source code available for review on [GitHub](https://github.com/mazzucci/local-ai-sidebar)
 
